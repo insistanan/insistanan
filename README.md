@@ -16,8 +16,9 @@
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 ![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
-![Rust](https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white)
-![Tauri](https://img.shields.io/badge/Tauri-24C8DB?style=for-the-badge&logo=tauri&logoColor=white)
+![Vue](https://img.shields.io/badge/Vue-4FC08D?style=for-the-badge&logo=vuedotjs&logoColor=white)
+![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
 
@@ -27,7 +28,10 @@
 
 ## 🐍 Contribution Snake
 
-![snake gif](https://raw.githubusercontent.com/insistanan/insistanan/output/github-snake.svg?v=2)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/insistanan/insistanan/output/github-snake-dark.svg">
+  <img alt="Contribution snake animation" src="https://raw.githubusercontent.com/insistanan/insistanan/output/github-snake.svg">
+</picture>
 
 ---
 
@@ -35,9 +39,14 @@
 
 <div align="center">
 
-![GitHub Stats](https://raw.githubusercontent.com/insistanan/insistanan/output/github-stats.svg)
-
-![Top Languages](https://raw.githubusercontent.com/insistanan/insistanan/output/top-langs.svg)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/insistanan/insistanan/output/github-stats-dark.svg">
+  <img width="47%" alt="GitHub stats" src="https://raw.githubusercontent.com/insistanan/insistanan/output/github-stats.svg">
+</picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/insistanan/insistanan/output/top-langs-dark.svg">
+  <img width="47%" alt="Top languages" src="https://raw.githubusercontent.com/insistanan/insistanan/output/top-langs.svg">
+</picture>
 
 </div>
 
@@ -48,4 +57,12 @@
 | Project | Description | Tech |
 | --- | --- | --- |
 | [GPT Image Playground](https://github.com/insistanan/GPT_Image_Playground) | GPT-Image-2 参数可视化、API 调用、输入输出存储与复用，支持多请求并行处理。 | TypeScript, React, Vite, Tailwind CSS |
-| [PromptHarbor](https://github.com/insistanan/PromptHarbor) | 面向 Claude Code 和 Codex CLI 的本地提示词工作台，支持草稿、复制提交、历史回看与搜索。 | Rust, Tauri, TypeScript |
+| [api-proxy](https://github.com/insistanan/api-proxy) | 自托管 LLM API 网关，统一接入 Claude、OpenAI、Gemini 与图片接口，内置渠道调度、故障转移、内容安全与 Vue 管理台，单二进制单端口运行。 | Go, Vue, SQLite |
+
+---
+
+<div align="center">
+
+![Profile views](https://komarev.com/ghpvc/?username=insistanan&style=flat-square&color=36BCF7&label=Profile+views)
+
+</div>
